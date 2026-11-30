@@ -25,8 +25,10 @@ Prove or disprove that every language decidable by a deterministic polynomial-ti
 
 ## Steps
 
+- [[programs/l-p-problem/frt_f4a1eb30bdce|Push the frontier: L = P Problem]] `verified` · w60
 - [[programs/l-p-problem/pm-054-formalize|Formalize L = P Problem in Lean 4]] `verifying` · w20
 - [[programs/l-p-problem/pm-054-frontier|Map barriers, subcases & attack frontier for L = P Problem]] `open` · w30
+- [[programs/l-p-problem/task_57dc992f8e51a15c|Test the parity certificate when nonlinear gates have logarithmic live width]] `verified` · w10
 
 <!-- agihome:end -->
 
